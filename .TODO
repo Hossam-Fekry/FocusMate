@@ -3,11 +3,12 @@ Todo:
   ✔ Update the save algorithm in the settings page @done(26-08-12 01:35)
   
 Gamification:
-  ☐ Add the dark-blue theme (the default theme) in the shop to make the user able to chose it again after buying another theme
+  ✔ Add the dark-blue theme (the default theme) in the shop to make the user able to chose it again after buying another theme @started(26-12-30 07:12) @done(26-12-30 07:42) @lasted(30m57s)
   ☐ Work on improving the Golden theme design to make it more nice and elegant
   ☐ make a list with a new themes
   ☐ Add new ways to spend conins
   ☐ Start Planning and desingning for the 
+  ✔ Fix the shop page items sizing and placment to be dynamic and not fixed to the window size and make it scrollable if the items are more than the window size @done(26-12-30 07:43)
   
 SocialMedia blocking:
   ✔ Add a feature to the distractions list to make the user able to add the distractions @started(26-08-12 01:36) @done(26-08-12 03:36) @lasted(2h40s)
